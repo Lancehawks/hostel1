@@ -55,9 +55,9 @@ export default function WhyChooseUs() {
           {reasons.map((reason, index) => (
             <div
               key={index}
-              className="text-center p-8 rounded-xl bg-gradient-to-br from-indigo-50 to-purple-50 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2"
+              className="text-center p-8 rounded-xl bg-gray-50 hover:bg-white hover:shadow-lg transition-all duration-300 border border-gray-200"
             >
-              <div className="inline-flex items-center justify-center w-16 h-16 bg-indigo-600 text-white rounded-full mb-6">
+              <div className="inline-flex items-center justify-center w-16 h-16 bg-indigo-600 text-white rounded-lg mb-6">
                 {reason.icon}
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-3">{reason.title}</h3>

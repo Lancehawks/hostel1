@@ -94,7 +94,7 @@ export default function RoomsPreview() {
         <div className="text-center">
           <Link
             href="/rooms"
-            className="inline-block bg-indigo-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-indigo-700 transition-colors duration-200 shadow-lg hover:shadow-xl mr-4 mb-4"
+            className="inline-block bg-indigo-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-indigo-700 transition-colors duration-200 shadow-lg mr-4 mb-4"
           >
             View All Rooms
           </Link>
@@ -102,7 +102,7 @@ export default function RoomsPreview() {
             href="https://wa.me/918485897427?text=Hi%2C%20I%20would%20like%20to%20inquire%20about%20room%20availability%20at%20KotaStay"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block bg-green-500 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-green-600 transition-colors duration-200 shadow-lg hover:shadow-xl mb-4"
+            className="inline-block bg-green-500 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-green-600 transition-colors duration-200 shadow-lg mb-4"
           >
             Book on WhatsApp
           </a>
